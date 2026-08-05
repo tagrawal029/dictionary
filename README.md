@@ -1,13 +1,9 @@
-# dictionary
+# Dictionary
 
-Python script: `dictionary.py`
+Python dictionary-based data lookup program.
 
 ## Overview
-
-_Add a short description of what this script does._
+A program that demonstrates using Python dictionaries for storing and looking up key-value data.
 
 ## Run it
-
-```
 python "dictionary.py"
-```
