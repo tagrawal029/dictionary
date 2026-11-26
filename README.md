@@ -1,9 +1,9 @@
 # Dictionary
 
-Python dictionary-based data lookup program.
-
-## Overview
-A program that demonstrates using Python dictionaries for storing and looking up key-value data.
+A small English to Spanish dictionary I used to practice Python dictionaries: adding entries, looking them up, deleting them, and counting them.
 
 ## Run it
-python "dictionary.py"
+
+```bash
+python dictionary.py
+```
